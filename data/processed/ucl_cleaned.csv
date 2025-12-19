@@ -1,0 +1,1001 @@
+HomeTeam,AwayTeam,HS,AS,FTR,HomeTeam_Id,AwayTeam_Id,Result_Id
+Real Madrid,Inter Milan,1,3,A,12,7,0
+Real Madrid,Dortmund,3,0,H,12,6,2
+Real Madrid,Man City,1,2,A,12,10,0
+Bayer Leverkusen,Arsenal,3,1,H,4,1,2
+Barcelona,Inter Milan,4,3,H,3,7,2
+Bayern Munich,Atletico Madrid,1,3,A,5,2,0
+Arsenal,Bayern Munich,2,0,H,1,5,2
+AC Milan,Arsenal,0,3,A,0,1,0
+Liverpool,Man City,3,2,H,9,10,2
+Juventus,Bayer Leverkusen,2,2,D,8,4,1
+Inter Milan,Bayern Munich,4,2,H,7,5,2
+PSG,Barcelona,4,2,H,11,3,2
+PSG,AC Milan,3,0,H,11,0,2
+Arsenal,Bayern Munich,4,2,H,1,5,2
+Arsenal,Atletico Madrid,0,2,A,1,2,0
+PSG,Juventus,1,3,A,11,8,0
+Inter Milan,Bayer Leverkusen,2,3,A,7,4,0
+PSG,Atletico Madrid,2,3,A,11,2,0
+Dortmund,Arsenal,3,2,H,6,1,2
+PSG,Dortmund,1,2,A,11,6,0
+Bayer Leverkusen,AC Milan,0,2,A,4,0,0
+Inter Milan,Arsenal,4,3,H,7,1,2
+Liverpool,Dortmund,3,0,H,9,6,2
+Arsenal,Inter Milan,0,3,A,1,7,0
+Man City,Bayern Munich,0,2,A,10,5,0
+Juventus,Arsenal,4,0,H,8,1,2
+Dortmund,Inter Milan,1,0,H,6,7,2
+AC Milan,Bayern Munich,0,2,A,0,5,0
+Bayern Munich,AC Milan,0,2,A,5,0,0
+Arsenal,Atletico Madrid,2,3,A,1,2,0
+Barcelona,Man City,4,1,H,3,10,2
+Juventus,Bayer Leverkusen,4,1,H,8,4,2
+Liverpool,Bayer Leverkusen,4,2,H,9,4,2
+Real Madrid,Barcelona,2,1,H,12,3,2
+AC Milan,Atletico Madrid,0,1,A,0,2,0
+Dortmund,Bayern Munich,3,1,H,6,5,2
+Juventus,Bayer Leverkusen,4,3,H,8,4,2
+Atletico Madrid,Juventus,2,3,A,2,8,0
+Juventus,Barcelona,4,1,H,8,3,2
+Atletico Madrid,Juventus,1,1,D,2,8,1
+PSG,Dortmund,3,1,H,11,6,2
+Atletico Madrid,Liverpool,4,1,H,2,9,2
+AC Milan,PSG,1,2,A,0,11,0
+AC Milan,PSG,2,2,D,0,11,1
+Arsenal,Bayer Leverkusen,3,0,H,1,4,2
+Liverpool,Dortmund,3,3,D,9,6,1
+Dortmund,AC Milan,4,3,H,6,0,2
+Liverpool,Bayern Munich,2,3,A,9,5,0
+Barcelona,Dortmund,4,3,H,3,6,2
+Bayern Munich,Barcelona,4,2,H,5,3,2
+Dortmund,Juventus,1,2,A,6,8,0
+AC Milan,Bayern Munich,3,1,H,0,5,2
+Juventus,AC Milan,1,3,A,8,0,0
+Dortmund,Real Madrid,0,0,D,6,12,1
+Inter Milan,Arsenal,2,1,H,7,1,2
+Atletico Madrid,Liverpool,1,1,D,2,9,1
+Man City,Bayer Leverkusen,0,0,D,10,4,1
+PSG,Inter Milan,1,0,H,11,7,2
+Arsenal,Man City,1,2,A,1,10,0
+Barcelona,Liverpool,4,0,H,3,9,2
+Atletico Madrid,Barcelona,2,3,A,2,3,0
+Bayern Munich,PSG,1,2,A,5,11,0
+Bayern Munich,Bayer Leverkusen,4,0,H,5,4,2
+Dortmund,Liverpool,3,2,H,6,9,2
+PSG,Barcelona,2,0,H,11,3,2
+AC Milan,Arsenal,0,1,A,0,1,0
+Real Madrid,Bayer Leverkusen,4,1,H,12,4,2
+Man City,AC Milan,4,3,H,10,0,2
+Liverpool,Man City,3,0,H,9,10,2
+Bayern Munich,Dortmund,2,1,H,5,6,2
+PSG,Man City,0,3,A,11,10,0
+Inter Milan,Barcelona,0,0,D,7,3,1
+Barcelona,Man City,3,1,H,3,10,2
+Liverpool,Bayer Leverkusen,2,1,H,9,4,2
+Man City,Bayer Leverkusen,1,2,A,10,4,0
+Arsenal,Bayern Munich,0,2,A,1,5,0
+Barcelona,Bayern Munich,0,1,A,3,5,0
+Arsenal,Liverpool,0,2,A,1,9,0
+PSG,Bayer Leverkusen,4,0,H,11,4,2
+Arsenal,Man City,3,3,D,1,10,1
+Man City,Liverpool,3,1,H,10,9,2
+Liverpool,Real Madrid,1,1,D,9,12,1
+AC Milan,PSG,3,0,H,0,11,2
+Real Madrid,Liverpool,3,3,D,12,9,1
+PSG,Real Madrid,3,0,H,11,12,2
+Real Madrid,Barcelona,3,3,D,12,3,1
+Atletico Madrid,Dortmund,1,2,A,2,6,0
+Bayern Munich,PSG,4,3,H,5,11,2
+Liverpool,Dortmund,3,0,H,9,6,2
+Inter Milan,Bayern Munich,0,1,A,7,5,0
+Liverpool,AC Milan,2,1,H,9,0,2
+Juventus,Man City,0,1,A,8,10,0
+Dortmund,Bayer Leverkusen,0,0,D,6,4,1
+Arsenal,Juventus,2,3,A,1,8,0
+Atletico Madrid,Dortmund,0,2,A,2,6,0
+PSG,Atletico Madrid,3,3,D,11,2,1
+Inter Milan,Atletico Madrid,1,0,H,7,2,2
+Juventus,Dortmund,4,1,H,8,6,2
+Liverpool,Atletico Madrid,3,0,H,9,2,2
+Bayern Munich,Man City,0,0,D,5,10,1
+Barcelona,Atletico Madrid,1,1,D,3,2,1
+Bayern Munich,AC Milan,3,3,D,5,0,1
+Bayer Leverkusen,Atletico Madrid,2,3,A,4,2,0
+AC Milan,Juventus,4,0,H,0,8,2
+Bayern Munich,Dortmund,4,2,H,5,6,2
+Man City,Bayer Leverkusen,4,3,H,10,4,2
+Dortmund,Bayer Leverkusen,0,2,A,6,4,0
+Bayern Munich,Barcelona,2,3,A,5,3,0
+Dortmund,AC Milan,2,2,D,6,0,1
+Inter Milan,AC Milan,2,3,A,7,0,0
+PSG,Inter Milan,3,1,H,11,7,2
+Inter Milan,Bayer Leverkusen,3,3,D,7,4,1
+PSG,AC Milan,3,3,D,11,0,1
+Barcelona,Bayern Munich,1,1,D,3,5,1
+Barcelona,Juventus,3,2,H,3,8,2
+Bayer Leverkusen,Man City,4,1,H,4,10,2
+Bayern Munich,PSG,3,0,H,5,11,2
+Atletico Madrid,AC Milan,4,3,H,2,0,2
+Bayern Munich,PSG,3,1,H,5,11,2
+Liverpool,AC Milan,3,2,H,9,0,2
+Real Madrid,Bayer Leverkusen,3,0,H,12,4,2
+Liverpool,Real Madrid,4,0,H,9,12,2
+Real Madrid,PSG,3,2,H,12,11,2
+Inter Milan,Dortmund,3,3,D,7,6,1
+PSG,Inter Milan,0,1,A,11,7,0
+Bayer Leverkusen,PSG,4,2,H,4,11,2
+PSG,Liverpool,2,1,H,11,9,2
+Real Madrid,PSG,3,3,D,12,11,1
+Juventus,Arsenal,1,3,A,8,1,0
+Liverpool,Atletico Madrid,0,2,A,9,2,0
+Inter Milan,Man City,1,1,D,7,10,1
+Bayern Munich,Inter Milan,2,2,D,5,7,1
+Dortmund,Arsenal,4,0,H,6,1,2
+AC Milan,Barcelona,0,2,A,0,3,0
+Dortmund,Real Madrid,2,2,D,6,12,1
+Bayer Leverkusen,Inter Milan,0,1,A,4,7,0
+Arsenal,Dortmund,2,1,H,1,6,2
+PSG,Juventus,3,2,H,11,8,2
+Bayern Munich,Dortmund,3,3,D,5,6,1
+Dortmund,Real Madrid,4,1,H,6,12,2
+Bayern Munich,Arsenal,0,3,A,5,1,0
+Dortmund,Bayer Leverkusen,0,1,A,6,4,0
+Bayer Leverkusen,Inter Milan,2,0,H,4,7,2
+Inter Milan,Atletico Madrid,4,1,H,7,2,2
+Arsenal,AC Milan,2,2,D,1,0,1
+Inter Milan,Atletico Madrid,4,0,H,7,2,2
+Real Madrid,Juventus,3,1,H,12,8,2
+Inter Milan,Atletico Madrid,2,2,D,7,2,1
+Arsenal,Barcelona,3,3,D,1,3,1
+PSG,Atletico Madrid,1,3,A,11,2,0
+PSG,Bayer Leverkusen,4,3,H,11,4,2
+Juventus,Real Madrid,3,3,D,8,12,1
+AC Milan,Arsenal,3,0,H,0,1,2
+Bayer Leverkusen,Arsenal,2,0,H,4,1,2
+Real Madrid,Inter Milan,1,0,H,12,7,2
+Bayer Leverkusen,Juventus,4,1,H,4,8,2
+Man City,Dortmund,0,1,A,10,6,0
+Inter Milan,AC Milan,1,1,D,7,0,1
+PSG,Liverpool,1,2,A,11,9,0
+Atletico Madrid,AC Milan,1,3,A,2,0,0
+Liverpool,Dortmund,1,3,A,9,6,0
+PSG,Barcelona,0,0,D,11,3,1
+Bayern Munich,Barcelona,4,3,H,5,3,2
+Real Madrid,Inter Milan,1,3,A,12,7,0
+Real Madrid,Barcelona,0,1,A,12,3,0
+Real Madrid,AC Milan,0,1,A,12,0,0
+Atletico Madrid,Man City,1,0,H,2,10,2
+PSG,Bayern Munich,4,3,H,11,5,2
+Juventus,AC Milan,0,3,A,8,0,0
+Liverpool,Barcelona,3,3,D,9,3,1
+PSG,Real Madrid,1,2,A,11,12,0
+Barcelona,PSG,1,2,A,3,11,0
+AC Milan,Bayern Munich,3,0,H,0,5,2
+Real Madrid,Barcelona,1,2,A,12,3,0
+Juventus,Arsenal,3,1,H,8,1,2
+Inter Milan,Barcelona,4,2,H,7,3,2
+Barcelona,Inter Milan,1,1,D,3,7,1
+Man City,Inter Milan,3,2,H,10,7,2
+Liverpool,Man City,0,2,A,9,10,0
+Man City,Inter Milan,1,3,A,10,7,0
+Dortmund,Atletico Madrid,2,2,D,6,2,1
+Atletico Madrid,PSG,3,2,H,2,11,2
+Real Madrid,Barcelona,4,1,H,12,3,2
+Bayer Leverkusen,Atletico Madrid,1,3,A,4,2,0
+Liverpool,Barcelona,0,1,A,9,3,0
+Man City,Atletico Madrid,1,2,A,10,2,0
+Barcelona,Dortmund,1,3,A,3,6,0
+Juventus,PSG,3,0,H,8,11,2
+Inter Milan,Bayer Leverkusen,2,1,H,7,4,2
+Bayer Leverkusen,Real Madrid,2,3,A,4,12,0
+Inter Milan,Real Madrid,3,0,H,7,12,2
+Real Madrid,Barcelona,2,0,H,12,3,2
+Bayern Munich,Dortmund,0,1,A,5,6,0
+Atletico Madrid,Bayern Munich,0,3,A,2,5,0
+PSG,Bayern Munich,4,1,H,11,5,2
+Bayern Munich,Juventus,4,0,H,5,8,2
+Atletico Madrid,Bayer Leverkusen,4,2,H,2,4,2
+Barcelona,AC Milan,1,0,H,3,0,2
+Barcelona,Atletico Madrid,1,0,H,3,2,2
+Real Madrid,Atletico Madrid,0,2,A,12,2,0
+Liverpool,Atletico Madrid,4,2,H,9,2,2
+Dortmund,AC Milan,3,1,H,6,0,2
+AC Milan,Arsenal,2,2,D,0,1,1
+Barcelona,Dortmund,4,3,H,3,6,2
+PSG,Real Madrid,3,2,H,11,12,2
+PSG,Juventus,4,1,H,11,8,2
+Real Madrid,Bayer Leverkusen,1,3,A,12,4,0
+Atletico Madrid,Inter Milan,2,0,H,2,7,2
+AC Milan,Bayer Leverkusen,0,0,D,0,4,1
+Bayern Munich,Barcelona,4,0,H,5,3,2
+Inter Milan,Bayern Munich,4,2,H,7,5,2
+Bayern Munich,Liverpool,4,0,H,5,9,2
+Real Madrid,Inter Milan,3,2,H,12,7,2
+Real Madrid,PSG,0,1,A,12,11,0
+Man City,Arsenal,3,3,D,10,1,1
+Liverpool,Bayern Munich,2,1,H,9,5,2
+Atletico Madrid,Bayern Munich,1,1,D,2,5,1
+Arsenal,Man City,0,2,A,1,10,0
+Arsenal,Barcelona,4,3,H,1,3,2
+Juventus,Atletico Madrid,3,2,H,8,2,2
+Liverpool,Inter Milan,0,3,A,9,7,0
+Man City,Atletico Madrid,2,1,H,10,2,2
+Inter Milan,Bayer Leverkusen,1,3,A,7,4,0
+AC Milan,Arsenal,2,1,H,0,1,2
+Dortmund,Inter Milan,1,0,H,6,7,2
+Juventus,Bayern Munich,2,2,D,8,5,1
+PSG,Dortmund,3,2,H,11,6,2
+AC Milan,Bayer Leverkusen,2,0,H,0,4,2
+Arsenal,Bayern Munich,4,2,H,1,5,2
+Bayern Munich,Arsenal,2,3,A,5,1,0
+Dortmund,Juventus,3,0,H,6,8,2
+Bayern Munich,AC Milan,3,2,H,5,0,2
+Liverpool,Dortmund,0,1,A,9,6,0
+Barcelona,Liverpool,3,0,H,3,9,2
+Arsenal,Real Madrid,2,0,H,1,12,2
+Arsenal,PSG,1,2,A,1,11,0
+Barcelona,Inter Milan,2,1,H,3,7,2
+Juventus,Barcelona,0,2,A,8,3,0
+Juventus,Liverpool,1,1,D,8,9,1
+Liverpool,Bayern Munich,3,3,D,9,5,1
+Arsenal,Dortmund,2,2,D,1,6,1
+Real Madrid,Liverpool,1,0,H,12,9,2
+Atletico Madrid,Bayern Munich,4,1,H,2,5,2
+Liverpool,Arsenal,3,2,H,9,1,2
+Bayer Leverkusen,Juventus,0,0,D,4,8,1
+Inter Milan,Barcelona,3,2,H,7,3,2
+Bayern Munich,Bayer Leverkusen,1,2,A,5,4,0
+Bayern Munich,Liverpool,4,1,H,5,9,2
+Bayer Leverkusen,Inter Milan,4,2,H,4,7,2
+PSG,Inter Milan,0,1,A,11,7,0
+Barcelona,Arsenal,4,1,H,3,1,2
+Inter Milan,Man City,2,0,H,7,10,2
+PSG,Atletico Madrid,1,3,A,11,2,0
+Man City,Dortmund,4,0,H,10,6,2
+Man City,PSG,0,3,A,10,11,0
+Dortmund,Juventus,1,2,A,6,8,0
+AC Milan,Arsenal,0,1,A,0,1,0
+Liverpool,Arsenal,3,2,H,9,1,2
+Barcelona,Liverpool,2,0,H,3,9,2
+Arsenal,Man City,4,1,H,1,10,2
+Liverpool,Arsenal,0,2,A,9,1,0
+Liverpool,Arsenal,1,3,A,9,1,0
+Juventus,AC Milan,1,2,A,8,0,0
+Juventus,Man City,1,1,D,8,10,1
+Liverpool,PSG,2,0,H,9,11,2
+Barcelona,Atletico Madrid,4,0,H,3,2,2
+Liverpool,Bayern Munich,4,0,H,9,5,2
+Bayer Leverkusen,Liverpool,0,3,A,4,9,0
+Man City,Bayer Leverkusen,3,1,H,10,4,2
+Bayern Munich,Arsenal,4,2,H,5,1,2
+Real Madrid,Bayern Munich,0,2,A,12,5,0
+PSG,Inter Milan,3,2,H,11,7,2
+Bayern Munich,Barcelona,1,3,A,5,3,0
+Atletico Madrid,Arsenal,2,0,H,2,1,2
+Atletico Madrid,AC Milan,2,2,D,2,0,1
+Barcelona,Real Madrid,2,2,D,3,12,1
+PSG,Arsenal,4,2,H,11,1,2
+Real Madrid,Arsenal,2,2,D,12,1,1
+Real Madrid,Barcelona,1,2,A,12,3,0
+Real Madrid,Bayern Munich,0,1,A,12,5,0
+Juventus,Liverpool,0,2,A,8,9,0
+Arsenal,AC Milan,2,3,A,1,0,0
+PSG,Real Madrid,1,1,D,11,12,1
+Bayern Munich,Atletico Madrid,4,3,H,5,2,2
+AC Milan,Liverpool,2,2,D,0,9,1
+Arsenal,Bayern Munich,0,3,A,1,5,0
+Inter Milan,Arsenal,3,2,H,7,1,2
+Dortmund,Real Madrid,1,3,A,6,12,0
+Bayer Leverkusen,Barcelona,1,1,D,4,3,1
+Barcelona,Bayer Leverkusen,3,2,H,3,4,2
+AC Milan,Barcelona,0,2,A,0,3,0
+Atletico Madrid,Bayer Leverkusen,4,2,H,2,4,2
+Inter Milan,PSG,3,1,H,7,11,2
+Arsenal,Real Madrid,2,1,H,1,12,2
+PSG,Dortmund,0,3,A,11,6,0
+Barcelona,Dortmund,2,3,A,3,6,0
+Barcelona,Real Madrid,3,2,H,3,12,2
+Atletico Madrid,Barcelona,1,0,H,2,3,2
+Man City,Dortmund,4,2,H,10,6,2
+Liverpool,Inter Milan,2,0,H,9,7,2
+AC Milan,Inter Milan,0,3,A,0,7,0
+Inter Milan,Atletico Madrid,3,3,D,7,2,1
+Real Madrid,Bayern Munich,1,0,H,12,5,2
+Dortmund,PSG,4,2,H,6,11,2
+Bayern Munich,Real Madrid,4,1,H,5,12,2
+Bayern Munich,Man City,4,3,H,5,10,2
+Inter Milan,AC Milan,4,3,H,7,0,2
+Liverpool,Barcelona,1,1,D,9,3,1
+Inter Milan,Dortmund,3,1,H,7,6,2
+Inter Milan,Dortmund,3,0,H,7,6,2
+Liverpool,AC Milan,0,3,A,9,0,0
+Dortmund,Juventus,4,0,H,6,8,2
+Atletico Madrid,Juventus,2,2,D,2,8,1
+Dortmund,Barcelona,3,3,D,6,3,1
+Man City,Real Madrid,0,3,A,10,12,0
+AC Milan,Man City,4,1,H,0,10,2
+Dortmund,PSG,0,3,A,6,11,0
+PSG,Bayern Munich,2,1,H,11,5,2
+Barcelona,Bayer Leverkusen,4,3,H,3,4,2
+Dortmund,Inter Milan,1,0,H,6,7,2
+Juventus,Inter Milan,4,2,H,8,7,2
+Barcelona,Dortmund,4,2,H,3,6,2
+Atletico Madrid,AC Milan,0,3,A,2,0,0
+Bayer Leverkusen,Arsenal,1,2,A,4,1,0
+Bayer Leverkusen,Inter Milan,3,3,D,4,7,1
+Dortmund,Man City,2,2,D,6,10,1
+Atletico Madrid,Dortmund,1,1,D,2,6,1
+Dortmund,Liverpool,4,2,H,6,9,2
+Dortmund,Bayern Munich,4,3,H,6,5,2
+Inter Milan,Bayer Leverkusen,3,1,H,7,4,2
+AC Milan,Inter Milan,4,1,H,0,7,2
+Bayer Leverkusen,AC Milan,0,1,A,4,0,0
+Real Madrid,PSG,3,1,H,12,11,2
+Bayern Munich,Real Madrid,1,3,A,5,12,0
+AC Milan,Man City,4,0,H,0,10,2
+Real Madrid,Man City,3,1,H,12,10,2
+Juventus,Bayern Munich,4,1,H,8,5,2
+Bayern Munich,PSG,2,0,H,5,11,2
+Real Madrid,AC Milan,1,2,A,12,0,0
+Bayer Leverkusen,AC Milan,2,1,H,4,0,2
+Liverpool,Man City,0,0,D,9,10,1
+PSG,Liverpool,2,3,A,11,9,0
+Man City,Liverpool,2,3,A,10,9,0
+Liverpool,PSG,4,0,H,9,11,2
+Inter Milan,Barcelona,0,0,D,7,3,1
+Inter Milan,PSG,0,3,A,7,11,0
+Real Madrid,Barcelona,2,1,H,12,3,2
+PSG,Juventus,1,1,D,11,8,1
+AC Milan,Liverpool,0,0,D,0,9,1
+Bayern Munich,PSG,2,1,H,5,11,2
+Man City,Inter Milan,2,0,H,10,7,2
+Man City,Dortmund,4,2,H,10,6,2
+Arsenal,Inter Milan,1,0,H,1,7,2
+Inter Milan,Barcelona,0,1,A,7,3,0
+Man City,Inter Milan,0,3,A,10,7,0
+Bayer Leverkusen,Juventus,4,2,H,4,8,2
+Real Madrid,Dortmund,0,1,A,12,6,0
+Bayern Munich,AC Milan,0,0,D,5,0,1
+Atletico Madrid,PSG,0,0,D,2,11,1
+Real Madrid,Bayer Leverkusen,0,3,A,12,4,0
+AC Milan,Arsenal,2,0,H,0,1,2
+Bayern Munich,Dortmund,1,2,A,5,6,0
+Barcelona,Dortmund,1,3,A,3,6,0
+Barcelona,Real Madrid,2,2,D,3,12,1
+Bayer Leverkusen,Dortmund,0,3,A,4,6,0
+Atletico Madrid,Arsenal,2,1,H,2,1,2
+Inter Milan,Man City,1,2,A,7,10,0
+Juventus,Liverpool,3,2,H,8,9,2
+AC Milan,Atletico Madrid,2,3,A,0,2,0
+Atletico Madrid,Arsenal,1,3,A,2,1,0
+Bayer Leverkusen,Barcelona,0,0,D,4,3,1
+Atletico Madrid,Bayer Leverkusen,1,3,A,2,4,0
+PSG,Arsenal,0,2,A,11,1,0
+Atletico Madrid,Juventus,1,3,A,2,8,0
+AC Milan,Man City,1,0,H,0,10,2
+Man City,Juventus,0,0,D,10,8,1
+Inter Milan,Real Madrid,1,1,D,7,12,1
+Bayer Leverkusen,Man City,0,2,A,4,10,0
+PSG,Atletico Madrid,0,0,D,11,2,1
+Bayern Munich,Dortmund,1,3,A,5,6,0
+Real Madrid,Bayern Munich,3,0,H,12,5,2
+Atletico Madrid,Man City,3,3,D,2,10,1
+PSG,Real Madrid,4,1,H,11,12,2
+Man City,Dortmund,3,0,H,10,6,2
+Arsenal,Bayer Leverkusen,0,0,D,1,4,1
+Atletico Madrid,Bayern Munich,3,3,D,2,5,1
+Real Madrid,Bayer Leverkusen,4,1,H,12,4,2
+Juventus,Real Madrid,3,0,H,8,12,2
+Barcelona,Juventus,3,0,H,3,8,2
+Juventus,Dortmund,3,2,H,8,6,2
+AC Milan,Bayern Munich,4,0,H,0,5,2
+Juventus,Man City,2,2,D,8,10,1
+Bayern Munich,Bayer Leverkusen,3,1,H,5,4,2
+Arsenal,Liverpool,4,1,H,1,9,2
+Real Madrid,Liverpool,0,0,D,12,9,1
+Bayern Munich,Dortmund,4,3,H,5,6,2
+Arsenal,Atletico Madrid,4,3,H,1,2,2
+Bayer Leverkusen,PSG,3,2,H,4,11,2
+Barcelona,PSG,3,0,H,3,11,2
+Bayer Leverkusen,Atletico Madrid,2,0,H,4,2,2
+Bayer Leverkusen,Dortmund,0,0,D,4,6,1
+Bayer Leverkusen,Bayern Munich,3,1,H,4,5,2
+Bayern Munich,Dortmund,2,3,A,5,6,0
+AC Milan,Liverpool,3,2,H,0,9,2
+Bayer Leverkusen,Man City,3,2,H,4,10,2
+Arsenal,Barcelona,0,0,D,1,3,1
+Juventus,Inter Milan,2,2,D,8,7,1
+Juventus,Arsenal,4,0,H,8,1,2
+AC Milan,Arsenal,0,2,A,0,1,0
+Inter Milan,Bayern Munich,3,3,D,7,5,1
+Man City,Juventus,4,3,H,10,8,2
+Arsenal,AC Milan,4,1,H,1,0,2
+Dortmund,Liverpool,3,0,H,6,9,2
+Dortmund,Juventus,3,1,H,6,8,2
+Real Madrid,Inter Milan,1,3,A,12,7,0
+Dortmund,Inter Milan,2,0,H,6,7,2
+AC Milan,Liverpool,1,1,D,0,9,1
+Man City,AC Milan,3,2,H,10,0,2
+Barcelona,Juventus,3,3,D,3,8,1
+Bayer Leverkusen,Barcelona,0,1,A,4,3,0
+AC Milan,Dortmund,2,0,H,0,6,2
+Arsenal,Juventus,2,1,H,1,8,2
+Real Madrid,Man City,4,1,H,12,10,2
+AC Milan,Real Madrid,3,1,H,0,12,2
+Juventus,Bayern Munich,4,1,H,8,5,2
+Juventus,Liverpool,3,1,H,8,9,2
+Real Madrid,PSG,2,3,A,12,11,0
+Liverpool,Dortmund,3,2,H,9,6,2
+Atletico Madrid,Inter Milan,2,2,D,2,7,1
+Liverpool,Inter Milan,3,0,H,9,7,2
+Liverpool,Real Madrid,3,1,H,9,12,2
+PSG,Juventus,4,3,H,11,8,2
+Real Madrid,Atletico Madrid,4,1,H,12,2,2
+Juventus,PSG,3,2,H,8,11,2
+Bayern Munich,Real Madrid,1,2,A,5,12,0
+PSG,Atletico Madrid,0,2,A,11,2,0
+Atletico Madrid,Man City,0,2,A,2,10,0
+Arsenal,Inter Milan,2,3,A,1,7,0
+Bayer Leverkusen,Atletico Madrid,4,1,H,4,2,2
+Liverpool,Real Madrid,1,0,H,9,12,2
+Man City,Bayern Munich,3,2,H,10,5,2
+Liverpool,Real Madrid,3,0,H,9,12,2
+Arsenal,Atletico Madrid,0,1,A,1,2,0
+AC Milan,Juventus,4,0,H,0,8,2
+Man City,Barcelona,0,3,A,10,3,0
+Man City,Real Madrid,4,0,H,10,12,2
+Atletico Madrid,Juventus,1,0,H,2,8,2
+Bayer Leverkusen,Real Madrid,4,2,H,4,12,2
+Inter Milan,Atletico Madrid,3,3,D,7,2,1
+Arsenal,Man City,4,1,H,1,10,2
+PSG,AC Milan,2,2,D,11,0,1
+Real Madrid,Bayern Munich,0,0,D,12,5,1
+Arsenal,Liverpool,2,0,H,1,9,2
+PSG,Dortmund,2,1,H,11,6,2
+Liverpool,Juventus,4,0,H,9,8,2
+Arsenal,Dortmund,4,0,H,1,6,2
+PSG,Bayern Munich,3,0,H,11,5,2
+Barcelona,Bayern Munich,2,2,D,3,5,1
+Bayer Leverkusen,Atletico Madrid,4,3,H,4,2,2
+Inter Milan,Arsenal,1,0,H,7,1,2
+AC Milan,Bayer Leverkusen,4,3,H,0,4,2
+Bayer Leverkusen,Inter Milan,1,0,H,4,7,2
+Juventus,Bayern Munich,4,3,H,8,5,2
+Real Madrid,Arsenal,0,1,A,12,1,0
+Arsenal,Inter Milan,2,0,H,1,7,2
+Real Madrid,Man City,0,2,A,12,10,0
+Barcelona,Arsenal,3,2,H,3,1,2
+Arsenal,Juventus,0,2,A,1,8,0
+Barcelona,Juventus,3,3,D,3,8,1
+Barcelona,Juventus,1,0,H,3,8,2
+PSG,Juventus,2,1,H,11,8,2
+Bayer Leverkusen,AC Milan,4,0,H,4,0,2
+Liverpool,Dortmund,1,1,D,9,6,1
+Real Madrid,Bayern Munich,2,2,D,12,5,1
+Inter Milan,Bayern Munich,0,2,A,7,5,0
+Bayer Leverkusen,Inter Milan,3,0,H,4,7,2
+Atletico Madrid,Real Madrid,3,2,H,2,12,2
+Real Madrid,PSG,4,3,H,12,11,2
+Atletico Madrid,Barcelona,0,3,A,2,3,0
+Inter Milan,Dortmund,4,3,H,7,6,2
+Juventus,Man City,1,1,D,8,10,1
+AC Milan,Barcelona,4,2,H,0,3,2
+Barcelona,Arsenal,3,1,H,3,1,2
+AC Milan,Real Madrid,1,3,A,0,12,0
+PSG,Man City,4,2,H,11,10,2
+Bayern Munich,Inter Milan,0,1,A,5,7,0
+Dortmund,AC Milan,2,1,H,6,0,2
+Man City,Juventus,2,2,D,10,8,1
+Bayern Munich,PSG,1,2,A,5,11,0
+Liverpool,AC Milan,2,2,D,9,0,1
+Liverpool,Barcelona,4,0,H,9,3,2
+Arsenal,AC Milan,4,1,H,1,0,2
+Atletico Madrid,AC Milan,0,1,A,2,0,0
+Dortmund,Atletico Madrid,0,3,A,6,2,0
+Barcelona,AC Milan,0,0,D,3,0,1
+PSG,Liverpool,4,2,H,11,9,2
+Dortmund,Juventus,0,3,A,6,8,0
+Dortmund,Barcelona,3,1,H,6,3,2
+Bayern Munich,Man City,3,0,H,5,10,2
+AC Milan,Bayer Leverkusen,3,3,D,0,4,1
+Real Madrid,Liverpool,2,2,D,12,9,1
+Inter Milan,PSG,4,0,H,7,11,2
+AC Milan,Dortmund,4,1,H,0,6,2
+Atletico Madrid,Dortmund,0,2,A,2,6,0
+Liverpool,Inter Milan,4,2,H,9,7,2
+Bayer Leverkusen,Inter Milan,0,0,D,4,7,1
+Barcelona,Inter Milan,1,2,A,3,7,0
+PSG,Inter Milan,0,1,A,11,7,0
+Atletico Madrid,Inter Milan,3,3,D,2,7,1
+Man City,Liverpool,3,3,D,10,9,1
+Barcelona,Real Madrid,4,1,H,3,12,2
+PSG,Barcelona,1,2,A,11,3,0
+PSG,Juventus,4,3,H,11,8,2
+PSG,AC Milan,3,1,H,11,0,2
+Bayer Leverkusen,Arsenal,2,1,H,4,1,2
+Juventus,Bayern Munich,1,2,A,8,5,0
+Bayer Leverkusen,PSG,2,0,H,4,11,2
+Juventus,AC Milan,2,3,A,8,0,0
+AC Milan,Bayern Munich,0,1,A,0,5,0
+Liverpool,AC Milan,0,0,D,9,0,1
+Man City,Arsenal,2,3,A,10,1,0
+Man City,Atletico Madrid,0,3,A,10,2,0
+Liverpool,Arsenal,3,3,D,9,1,1
+Juventus,Dortmund,4,1,H,8,6,2
+Man City,Atletico Madrid,2,1,H,10,2,2
+Bayer Leverkusen,Real Madrid,1,3,A,4,12,0
+Juventus,Bayern Munich,2,2,D,8,5,1
+Bayer Leverkusen,Arsenal,0,2,A,4,1,0
+Atletico Madrid,PSG,1,0,H,2,11,2
+Man City,PSG,0,3,A,10,11,0
+Barcelona,Arsenal,0,2,A,3,1,0
+Bayern Munich,Liverpool,3,3,D,5,9,1
+Barcelona,Real Madrid,3,1,H,3,12,2
+Bayern Munich,AC Milan,0,0,D,5,0,1
+Bayern Munich,Bayer Leverkusen,4,2,H,5,4,2
+Bayern Munich,Arsenal,2,2,D,5,1,1
+Real Madrid,Atletico Madrid,1,3,A,12,2,0
+Barcelona,Dortmund,4,3,H,3,6,2
+Bayer Leverkusen,AC Milan,0,1,A,4,0,0
+Arsenal,Barcelona,2,1,H,1,3,2
+AC Milan,Real Madrid,3,0,H,0,12,2
+Juventus,PSG,0,0,D,8,11,1
+Liverpool,Man City,4,1,H,9,10,2
+Liverpool,PSG,3,0,H,9,11,2
+Atletico Madrid,Liverpool,4,3,H,2,9,2
+Barcelona,Liverpool,4,1,H,3,9,2
+Atletico Madrid,AC Milan,3,2,H,2,0,2
+Atletico Madrid,Real Madrid,4,2,H,2,12,2
+PSG,Barcelona,1,0,H,11,3,2
+Juventus,Liverpool,1,1,D,8,9,1
+Dortmund,Atletico Madrid,3,0,H,6,2,2
+Atletico Madrid,Bayer Leverkusen,1,1,D,2,4,1
+Atletico Madrid,PSG,0,3,A,2,11,0
+Dortmund,Bayern Munich,1,1,D,6,5,1
+Bayer Leverkusen,Dortmund,2,3,A,4,6,0
+Juventus,Barcelona,4,3,H,8,3,2
+Juventus,Dortmund,0,1,A,8,6,0
+AC Milan,Real Madrid,0,3,A,0,12,0
+Inter Milan,Bayer Leverkusen,2,0,H,7,4,2
+Bayer Leverkusen,Dortmund,0,1,A,4,6,0
+Inter Milan,Bayer Leverkusen,2,2,D,7,4,1
+Arsenal,Barcelona,2,3,A,1,3,0
+Arsenal,PSG,2,2,D,1,11,1
+Liverpool,PSG,4,3,H,9,11,2
+Bayer Leverkusen,Man City,3,1,H,4,10,2
+Barcelona,AC Milan,1,2,A,3,0,0
+Dortmund,Juventus,4,1,H,6,8,2
+Atletico Madrid,Barcelona,4,1,H,2,3,2
+Dortmund,Bayern Munich,0,0,D,6,5,1
+Bayer Leverkusen,Atletico Madrid,3,1,H,4,2,2
+PSG,Real Madrid,1,1,D,11,12,1
+Inter Milan,Arsenal,4,0,H,7,1,2
+AC Milan,Bayern Munich,1,1,D,0,5,1
+Man City,Bayer Leverkusen,3,0,H,10,4,2
+Man City,Barcelona,1,3,A,10,3,0
+Barcelona,Liverpool,3,3,D,3,9,1
+Dortmund,Arsenal,2,1,H,6,1,2
+Liverpool,PSG,4,3,H,9,11,2
+Bayern Munich,Inter Milan,0,1,A,5,7,0
+Bayern Munich,Barcelona,4,0,H,5,3,2
+Juventus,Inter Milan,1,2,A,8,7,0
+Bayern Munich,Dortmund,4,0,H,5,6,2
+Man City,Real Madrid,3,3,D,10,12,1
+Real Madrid,Atletico Madrid,1,3,A,12,2,0
+Inter Milan,Atletico Madrid,0,0,D,7,2,1
+Juventus,Inter Milan,3,2,H,8,7,2
+Man City,Bayern Munich,3,3,D,10,5,1
+Arsenal,Dortmund,3,3,D,1,6,1
+Inter Milan,Dortmund,0,3,A,7,6,0
+Barcelona,Liverpool,0,1,A,3,9,0
+Barcelona,AC Milan,0,2,A,3,0,0
+Barcelona,Liverpool,2,1,H,3,9,2
+PSG,Liverpool,4,0,H,11,9,2
+Atletico Madrid,Bayer Leverkusen,0,1,A,2,4,0
+Real Madrid,Atletico Madrid,4,0,H,12,2,2
+Juventus,Real Madrid,2,0,H,8,12,2
+Inter Milan,Man City,1,2,A,7,10,0
+Man City,Bayer Leverkusen,3,1,H,10,4,2
+Liverpool,Barcelona,0,1,A,9,3,0
+Arsenal,Dortmund,0,3,A,1,6,0
+Bayern Munich,Man City,4,1,H,5,10,2
+Man City,Juventus,1,1,D,10,8,1
+Man City,Dortmund,3,1,H,10,6,2
+PSG,Man City,3,0,H,11,10,2
+PSG,Barcelona,0,0,D,11,3,1
+PSG,Liverpool,3,3,D,11,9,1
+Man City,Real Madrid,1,0,H,10,12,2
+Juventus,Real Madrid,2,3,A,8,12,0
+Bayer Leverkusen,Bayern Munich,4,3,H,4,5,2
+Man City,Bayern Munich,2,0,H,10,5,2
+Bayern Munich,Arsenal,1,2,A,5,1,0
+Bayern Munich,AC Milan,4,1,H,5,0,2
+AC Milan,Liverpool,0,0,D,0,9,1
+Bayer Leverkusen,Juventus,2,1,H,4,8,2
+PSG,Man City,1,2,A,11,10,0
+Liverpool,PSG,4,3,H,9,11,2
+Juventus,Liverpool,2,0,H,8,9,2
+AC Milan,Arsenal,2,2,D,0,1,1
+Dortmund,Inter Milan,4,0,H,6,7,2
+Bayern Munich,Inter Milan,2,0,H,5,7,2
+Man City,Dortmund,1,1,D,10,6,1
+Dortmund,Inter Milan,1,2,A,6,7,0
+AC Milan,Real Madrid,1,0,H,0,12,2
+Liverpool,Bayer Leverkusen,0,3,A,9,4,0
+Dortmund,Juventus,2,3,A,6,8,0
+Man City,Atletico Madrid,4,1,H,10,2,2
+Man City,AC Milan,4,1,H,10,0,2
+Arsenal,PSG,3,0,H,1,11,2
+Barcelona,Bayer Leverkusen,2,3,A,3,4,0
+Bayer Leverkusen,Barcelona,3,0,H,4,3,2
+Bayer Leverkusen,Arsenal,1,3,A,4,1,0
+PSG,Man City,4,3,H,11,10,2
+Bayer Leverkusen,Juventus,2,2,D,4,8,1
+Bayern Munich,Atletico Madrid,3,1,H,5,2,2
+Juventus,PSG,4,1,H,8,11,2
+Juventus,AC Milan,4,0,H,8,0,2
+Barcelona,Juventus,2,2,D,3,8,1
+Bayer Leverkusen,Dortmund,2,2,D,4,6,1
+Bayern Munich,AC Milan,3,0,H,5,0,2
+Arsenal,Bayer Leverkusen,1,0,H,1,4,2
+Arsenal,Man City,2,2,D,1,10,1
+Bayern Munich,Inter Milan,3,0,H,5,7,2
+AC Milan,Inter Milan,4,3,H,0,7,2
+Bayern Munich,Liverpool,0,0,D,5,9,1
+Juventus,PSG,3,2,H,8,11,2
+Dortmund,Man City,2,2,D,6,10,1
+Bayern Munich,Atletico Madrid,3,2,H,5,2,2
+Inter Milan,Man City,1,2,A,7,10,0
+Real Madrid,Atletico Madrid,4,0,H,12,2,2
+Man City,Real Madrid,4,1,H,10,12,2
+Arsenal,Bayern Munich,4,1,H,1,5,2
+Liverpool,AC Milan,4,1,H,9,0,2
+Juventus,PSG,4,0,H,8,11,2
+Juventus,Arsenal,3,1,H,8,1,2
+Arsenal,Juventus,2,2,D,1,8,1
+PSG,AC Milan,2,1,H,11,0,2
+AC Milan,Bayern Munich,2,2,D,0,5,1
+Bayer Leverkusen,Barcelona,0,0,D,4,3,1
+Arsenal,Atletico Madrid,1,1,D,1,2,1
+PSG,Real Madrid,3,2,H,11,12,2
+Juventus,AC Milan,2,0,H,8,0,2
+Juventus,Atletico Madrid,1,3,A,8,2,0
+Man City,Liverpool,3,3,D,10,9,1
+Man City,Barcelona,4,1,H,10,3,2
+Man City,Bayern Munich,3,0,H,10,5,2
+Atletico Madrid,Man City,4,2,H,2,10,2
+Barcelona,Atletico Madrid,4,2,H,3,2,2
+Atletico Madrid,Man City,0,1,A,2,10,0
+PSG,Arsenal,2,0,H,11,1,2
+Dortmund,Real Madrid,1,0,H,6,12,2
+Man City,Real Madrid,1,0,H,10,12,2
+Bayern Munich,Inter Milan,3,1,H,5,7,2
+Man City,Barcelona,4,2,H,10,3,2
+Juventus,Dortmund,3,0,H,8,6,2
+Arsenal,Bayern Munich,1,0,H,1,5,2
+AC Milan,Dortmund,4,0,H,0,6,2
+PSG,Man City,0,0,D,11,10,1
+Barcelona,Dortmund,3,0,H,3,6,2
+PSG,Barcelona,1,0,H,11,3,2
+Real Madrid,AC Milan,3,1,H,12,0,2
+Dortmund,Bayer Leverkusen,1,3,A,6,4,0
+Inter Milan,Arsenal,2,1,H,7,1,2
+Inter Milan,Juventus,0,3,A,7,8,0
+Bayer Leverkusen,Real Madrid,1,1,D,4,12,1
+Atletico Madrid,Man City,1,3,A,2,10,0
+Man City,AC Milan,4,0,H,10,0,2
+Atletico Madrid,Bayern Munich,1,1,D,2,5,1
+Inter Milan,Juventus,3,1,H,7,8,2
+Juventus,Atletico Madrid,4,2,H,8,2,2
+Bayern Munich,Inter Milan,0,0,D,5,7,1
+Barcelona,Atletico Madrid,0,2,A,3,2,0
+Juventus,Barcelona,0,1,A,8,3,0
+Liverpool,Real Madrid,2,2,D,9,12,1
+Bayern Munich,PSG,3,1,H,5,11,2
+PSG,AC Milan,3,1,H,11,0,2
+PSG,Arsenal,2,2,D,11,1,1
+Arsenal,Dortmund,3,3,D,1,6,1
+Real Madrid,Bayer Leverkusen,0,1,A,12,4,0
+Arsenal,PSG,1,0,H,1,11,2
+Juventus,Real Madrid,2,1,H,8,12,2
+Man City,Atletico Madrid,1,3,A,10,2,0
+Atletico Madrid,Real Madrid,1,2,A,2,12,0
+Man City,Inter Milan,4,0,H,10,7,2
+Real Madrid,Bayer Leverkusen,3,3,D,12,4,1
+Liverpool,Man City,1,1,D,9,10,1
+Inter Milan,Bayer Leverkusen,1,0,H,7,4,2
+PSG,Bayern Munich,3,1,H,11,5,2
+Barcelona,Inter Milan,2,2,D,3,7,1
+Bayern Munich,Liverpool,4,2,H,5,9,2
+Dortmund,Real Madrid,4,3,H,6,12,2
+Dortmund,Bayer Leverkusen,0,1,A,6,4,0
+Liverpool,AC Milan,0,1,A,9,0,0
+Real Madrid,Bayer Leverkusen,1,3,A,12,4,0
+AC Milan,PSG,2,3,A,0,11,0
+AC Milan,PSG,0,3,A,0,11,0
+Dortmund,Barcelona,4,3,H,6,3,2
+Barcelona,AC Milan,1,2,A,3,0,0
+Arsenal,PSG,2,0,H,1,11,2
+Man City,Inter Milan,2,2,D,10,7,1
+Bayer Leverkusen,Atletico Madrid,0,3,A,4,2,0
+Barcelona,Real Madrid,0,2,A,3,12,0
+Bayern Munich,Atletico Madrid,1,0,H,5,2,2
+Dortmund,Bayer Leverkusen,1,3,A,6,4,0
+Arsenal,Real Madrid,1,0,H,1,12,2
+Juventus,Arsenal,4,3,H,8,1,2
+Inter Milan,Arsenal,4,3,H,7,1,2
+Inter Milan,Atletico Madrid,2,3,A,7,2,0
+Juventus,Liverpool,2,3,A,8,9,0
+Inter Milan,Barcelona,0,0,D,7,3,1
+Dortmund,Bayern Munich,4,2,H,6,5,2
+Barcelona,Arsenal,1,0,H,3,1,2
+PSG,Real Madrid,0,3,A,11,12,0
+AC Milan,Bayern Munich,0,2,A,0,5,0
+Dortmund,AC Milan,4,0,H,6,0,2
+PSG,Juventus,3,2,H,11,8,2
+Bayern Munich,Inter Milan,4,0,H,5,7,2
+Barcelona,Real Madrid,3,3,D,3,12,1
+Juventus,Bayer Leverkusen,4,0,H,8,4,2
+Barcelona,Liverpool,1,0,H,3,9,2
+Barcelona,Arsenal,3,1,H,3,1,2
+Barcelona,Dortmund,3,3,D,3,6,1
+Man City,Bayern Munich,4,2,H,10,5,2
+Bayern Munich,Dortmund,3,2,H,5,6,2
+Atletico Madrid,Arsenal,1,2,A,2,1,0
+Dortmund,AC Milan,1,2,A,6,0,0
+Man City,Bayer Leverkusen,3,2,H,10,4,2
+Bayern Munich,Arsenal,3,1,H,5,1,2
+AC Milan,Barcelona,2,3,A,0,3,0
+Man City,PSG,0,0,D,10,11,1
+Liverpool,Arsenal,1,2,A,9,1,0
+Bayern Munich,Liverpool,4,2,H,5,9,2
+Atletico Madrid,Arsenal,1,1,D,2,1,1
+Bayern Munich,Real Madrid,0,0,D,5,12,1
+Man City,Real Madrid,4,3,H,10,12,2
+Inter Milan,Real Madrid,0,3,A,7,12,0
+PSG,Bayern Munich,3,2,H,11,5,2
+Dortmund,Man City,4,2,H,6,10,2
+PSG,Arsenal,3,0,H,11,1,2
+PSG,Barcelona,0,1,A,11,3,0
+AC Milan,Bayer Leverkusen,1,0,H,0,4,2
+Juventus,Man City,1,2,A,8,10,0
+Barcelona,Dortmund,2,2,D,3,6,1
+Liverpool,Bayer Leverkusen,1,0,H,9,4,2
+PSG,Bayern Munich,1,2,A,11,5,0
+PSG,Inter Milan,1,3,A,11,7,0
+Atletico Madrid,Inter Milan,4,2,H,2,7,2
+Man City,Arsenal,2,3,A,10,1,0
+Dortmund,Arsenal,3,3,D,6,1,1
+Real Madrid,Bayer Leverkusen,4,3,H,12,4,2
+AC Milan,Atletico Madrid,4,1,H,0,2,2
+Arsenal,Atletico Madrid,0,3,A,1,2,0
+Real Madrid,Bayern Munich,2,0,H,12,5,2
+Arsenal,Barcelona,1,1,D,1,3,1
+Man City,Juventus,1,0,H,10,8,2
+Inter Milan,Juventus,4,1,H,7,8,2
+Man City,Arsenal,3,0,H,10,1,2
+Juventus,Atletico Madrid,4,1,H,8,2,2
+Man City,Arsenal,2,2,D,10,1,1
+Atletico Madrid,Real Madrid,1,3,A,2,12,0
+Atletico Madrid,Man City,1,2,A,2,10,0
+Barcelona,Man City,2,0,H,3,10,2
+Bayer Leverkusen,Liverpool,3,2,H,4,9,2
+Dortmund,Atletico Madrid,0,3,A,6,2,0
+Man City,Real Madrid,2,0,H,10,12,2
+PSG,Real Madrid,4,3,H,11,12,2
+Juventus,Bayern Munich,2,0,H,8,5,2
+Dortmund,Inter Milan,2,0,H,6,7,2
+Atletico Madrid,Barcelona,3,2,H,2,3,2
+Bayer Leverkusen,AC Milan,4,1,H,4,0,2
+Inter Milan,Real Madrid,4,0,H,7,12,2
+Barcelona,Bayer Leverkusen,1,1,D,3,4,1
+Bayer Leverkusen,Bayern Munich,3,1,H,4,5,2
+PSG,Real Madrid,4,2,H,11,12,2
+Dortmund,Bayern Munich,3,3,D,6,5,1
+Bayer Leverkusen,Liverpool,3,0,H,4,9,2
+Atletico Madrid,Bayern Munich,2,0,H,2,5,2
+Barcelona,Juventus,2,1,H,3,8,2
+Inter Milan,Bayer Leverkusen,3,2,H,7,4,2
+Real Madrid,AC Milan,3,2,H,12,0,2
+Bayern Munich,Man City,2,1,H,5,10,2
+Bayern Munich,Inter Milan,0,2,A,5,7,0
+Inter Milan,Atletico Madrid,4,1,H,7,2,2
+Barcelona,Atletico Madrid,4,1,H,3,2,2
+Arsenal,Barcelona,1,0,H,1,3,2
+Bayer Leverkusen,Arsenal,1,0,H,4,1,2
+Bayer Leverkusen,Liverpool,1,1,D,4,9,1
+Atletico Madrid,Arsenal,0,0,D,2,1,1
+Arsenal,Real Madrid,4,0,H,1,12,2
+AC Milan,Dortmund,3,2,H,0,6,2
+AC Milan,Inter Milan,3,3,D,0,7,1
+Barcelona,Arsenal,4,0,H,3,1,2
+PSG,Barcelona,1,2,A,11,3,0
+PSG,Bayern Munich,1,1,D,11,5,1
+Barcelona,Bayer Leverkusen,1,0,H,3,4,2
+Real Madrid,Juventus,4,2,H,12,8,2
+PSG,Juventus,1,0,H,11,8,2
+Inter Milan,Dortmund,1,0,H,7,6,2
+Barcelona,Atletico Madrid,1,1,D,3,2,1
+Dortmund,PSG,3,1,H,6,11,2
+Dortmund,Real Madrid,1,1,D,6,12,1
+PSG,Atletico Madrid,2,3,A,11,2,0
+AC Milan,Man City,0,1,A,0,10,0
+PSG,Man City,0,3,A,11,10,0
+Dortmund,Arsenal,0,0,D,6,1,1
+PSG,Bayern Munich,1,2,A,11,5,0
+Man City,Bayer Leverkusen,0,2,A,10,4,0
+Atletico Madrid,Dortmund,3,0,H,2,6,2
+Bayer Leverkusen,Man City,2,1,H,4,10,2
+Dortmund,Barcelona,1,2,A,6,3,0
+Arsenal,Bayern Munich,3,3,D,1,5,1
+Barcelona,PSG,1,2,A,3,11,0
+Juventus,Barcelona,1,3,A,8,3,0
+Inter Milan,PSG,2,1,H,7,11,2
+PSG,Liverpool,2,1,H,11,9,2
+Atletico Madrid,PSG,1,1,D,2,11,1
+AC Milan,Inter Milan,0,3,A,0,7,0
+Man City,Juventus,3,1,H,10,8,2
+Juventus,Arsenal,2,1,H,8,1,2
+Real Madrid,Atletico Madrid,1,2,A,12,2,0
+PSG,Man City,0,3,A,11,10,0
+Bayer Leverkusen,Man City,0,1,A,4,10,0
+Barcelona,PSG,2,0,H,3,11,2
+Bayern Munich,Arsenal,3,2,H,5,1,2
+Juventus,Atletico Madrid,3,3,D,8,2,1
+AC Milan,PSG,4,0,H,0,11,2
+Real Madrid,AC Milan,1,0,H,12,0,2
+Real Madrid,Barcelona,4,0,H,12,3,2
+Barcelona,Man City,3,3,D,3,10,1
+Dortmund,Real Madrid,1,2,A,6,12,0
+Real Madrid,Juventus,3,1,H,12,8,2
+Juventus,Dortmund,2,3,A,8,6,0
+Arsenal,Real Madrid,0,0,D,1,12,1
+Liverpool,Dortmund,0,3,A,9,6,0
+AC Milan,Barcelona,4,0,H,0,3,2
+Bayer Leverkusen,PSG,3,2,H,4,11,2
+Arsenal,Inter Milan,1,3,A,1,7,0
+Liverpool,Real Madrid,3,0,H,9,12,2
+Juventus,Man City,4,1,H,8,10,2
+Juventus,AC Milan,3,0,H,8,0,2
+AC Milan,Liverpool,4,2,H,0,9,2
+Inter Milan,Juventus,3,1,H,7,8,2
+Arsenal,Liverpool,4,3,H,1,9,2
+AC Milan,Barcelona,2,1,H,0,3,2
+Liverpool,Bayern Munich,3,2,H,9,5,2
+Inter Milan,Bayer Leverkusen,0,3,A,7,4,0
+Man City,PSG,2,1,H,10,11,2
+Juventus,AC Milan,3,0,H,8,0,2
+Man City,Inter Milan,3,2,H,10,7,2
+Bayer Leverkusen,Dortmund,1,1,D,4,6,1
+Atletico Madrid,PSG,4,3,H,2,11,2
+Man City,Inter Milan,0,3,A,10,7,0
+Liverpool,Barcelona,4,3,H,9,3,2
+Liverpool,Barcelona,2,2,D,9,3,1
+Dortmund,Juventus,3,2,H,6,8,2
+Man City,Bayern Munich,0,3,A,10,5,0
+Bayern Munich,Juventus,1,3,A,5,8,0
+Man City,Bayer Leverkusen,2,2,D,10,4,1
+Juventus,Liverpool,2,3,A,8,9,0
+PSG,Arsenal,4,2,H,11,1,2
+PSG,Arsenal,0,2,A,11,1,0
+AC Milan,Man City,2,0,H,0,10,2
+Juventus,Real Madrid,2,0,H,8,12,2
+Bayer Leverkusen,Juventus,1,1,D,4,8,1
+Dortmund,PSG,1,1,D,6,11,1
+Bayern Munich,Real Madrid,2,3,A,5,12,0
+Barcelona,Liverpool,2,0,H,3,9,2
+Arsenal,Juventus,0,2,A,1,8,0
+Dortmund,AC Milan,3,1,H,6,0,2
+Dortmund,Bayern Munich,4,2,H,6,5,2
+PSG,Arsenal,1,3,A,11,1,0
+Bayer Leverkusen,PSG,4,0,H,4,11,2
+Liverpool,Dortmund,0,0,D,9,6,1
+AC Milan,Real Madrid,3,2,H,0,12,2
+Barcelona,Juventus,0,0,D,3,8,1
+Juventus,Man City,1,3,A,8,10,0
+Bayern Munich,Real Madrid,3,1,H,5,12,2
+Liverpool,Bayern Munich,3,1,H,9,5,2
+AC Milan,Arsenal,1,2,A,0,1,0
+AC Milan,PSG,4,2,H,0,11,2
+Bayern Munich,Atletico Madrid,1,0,H,5,2,2
+Man City,Atletico Madrid,1,0,H,10,2,2
+Atletico Madrid,Liverpool,4,1,H,2,9,2
+Arsenal,Atletico Madrid,2,2,D,1,2,1
+Barcelona,Bayern Munich,4,3,H,3,5,2
+AC Milan,Liverpool,3,3,D,0,9,1
+Juventus,Arsenal,0,0,D,8,1,1
+Barcelona,Juventus,1,0,H,3,8,2
+AC Milan,Dortmund,3,3,D,0,6,1
+Liverpool,Arsenal,3,2,H,9,1,2
+Atletico Madrid,AC Milan,3,3,D,2,0,1
+Arsenal,Atletico Madrid,3,0,H,1,2,2
+Bayern Munich,Atletico Madrid,1,0,H,5,2,2
+Real Madrid,Dortmund,2,3,A,12,6,0
+Bayer Leverkusen,Inter Milan,4,2,H,4,7,2
+PSG,Bayern Munich,4,1,H,11,5,2
+Dortmund,AC Milan,2,3,A,6,0,0
+Atletico Madrid,Arsenal,0,1,A,2,1,0
+Man City,Barcelona,3,1,H,10,3,2
+Dortmund,Inter Milan,1,2,A,6,7,0
+Dortmund,Arsenal,1,0,H,6,1,2
+Bayern Munich,Inter Milan,0,0,D,5,7,1
+Bayer Leverkusen,Man City,4,0,H,4,10,2
+Liverpool,Dortmund,0,2,A,9,6,0
+Arsenal,AC Milan,3,0,H,1,0,2
+PSG,Man City,1,2,A,11,10,0
+AC Milan,Atletico Madrid,2,0,H,0,2,2
+Arsenal,Man City,0,0,D,1,10,1
+Juventus,Bayern Munich,1,3,A,8,5,0
+Liverpool,Bayer Leverkusen,1,3,A,9,4,0
+Dortmund,Barcelona,3,2,H,6,3,2
+Arsenal,Bayern Munich,2,2,D,1,5,1
+AC Milan,Bayer Leverkusen,3,1,H,0,4,2
+Dortmund,Bayer Leverkusen,0,3,A,6,4,0
+Inter Milan,Barcelona,0,2,A,7,3,0
+Man City,Inter Milan,4,0,H,10,7,2
+PSG,Arsenal,1,2,A,11,1,0
+Inter Milan,Real Madrid,1,0,H,7,12,2
+AC Milan,Dortmund,3,2,H,0,6,2
+Inter Milan,Bayern Munich,4,2,H,7,5,2
+Dortmund,Bayer Leverkusen,2,1,H,6,4,2
+Inter Milan,Barcelona,2,1,H,7,3,2
+Barcelona,Liverpool,0,0,D,3,9,1
+Atletico Madrid,Arsenal,1,2,A,2,1,0
+Atletico Madrid,Juventus,4,0,H,2,8,2
+Man City,Arsenal,3,2,H,10,1,2
+Real Madrid,Man City,0,2,A,12,10,0
+Bayern Munich,Dortmund,1,0,H,5,6,2
+PSG,Barcelona,1,3,A,11,3,0
+Bayern Munich,Man City,4,1,H,5,10,2
+Atletico Madrid,Man City,3,0,H,2,10,2
+Dortmund,Bayer Leverkusen,0,3,A,6,4,0
+PSG,Barcelona,4,2,H,11,3,2
+PSG,Bayern Munich,4,3,H,11,5,2
+Atletico Madrid,PSG,1,2,A,2,11,0
+Juventus,Liverpool,2,0,H,8,9,2
+Bayern Munich,Dortmund,1,3,A,5,6,0
+Real Madrid,Dortmund,1,0,H,12,6,2
+Bayer Leverkusen,AC Milan,4,2,H,4,0,2
+Bayer Leverkusen,Atletico Madrid,3,0,H,4,2,2
+Man City,Liverpool,3,3,D,10,9,1
+Liverpool,AC Milan,1,2,A,9,0,0
+Arsenal,Dortmund,1,2,A,1,6,0
+Atletico Madrid,Bayer Leverkusen,0,3,A,2,4,0
+AC Milan,Juventus,1,0,H,0,8,2
+Real Madrid,AC Milan,3,2,H,12,0,2
+PSG,Barcelona,0,0,D,11,3,1
+Inter Milan,Dortmund,4,3,H,7,6,2
+Bayer Leverkusen,Man City,3,1,H,4,10,2
+Juventus,Atletico Madrid,3,2,H,8,2,2
+Man City,Arsenal,1,2,A,10,1,0
+Arsenal,Inter Milan,0,3,A,1,7,0
+Bayern Munich,Atletico Madrid,0,1,A,5,2,0
+Barcelona,Man City,4,3,H,3,10,2
+PSG,Barcelona,1,0,H,11,3,2
+Man City,AC Milan,1,1,D,10,0,1
+AC Milan,Bayern Munich,4,3,H,0,5,2
+PSG,Inter Milan,3,1,H,11,7,2
+PSG,Real Madrid,3,3,D,11,12,1
+Arsenal,Dortmund,0,2,A,1,6,0
+AC Milan,PSG,2,1,H,0,11,2
+Arsenal,Liverpool,2,1,H,1,9,2
+Juventus,Barcelona,4,3,H,8,3,2
+Dortmund,Real Madrid,1,1,D,6,12,1
+Juventus,Atletico Madrid,4,3,H,8,2,2
+AC Milan,Atletico Madrid,1,0,H,0,2,2
+Real Madrid,Inter Milan,4,3,H,12,7,2
+Liverpool,Atletico Madrid,3,1,H,9,2,2
+Liverpool,Juventus,1,1,D,9,8,1
+Arsenal,Liverpool,3,0,H,1,9,2
+Liverpool,Atletico Madrid,2,2,D,9,2,1
+Inter Milan,Liverpool,1,0,H,7,9,2
+Arsenal,Liverpool,3,3,D,1,9,1
+Arsenal,PSG,0,1,A,1,11,0
+Man City,Bayern Munich,3,2,H,10,5,2
+Liverpool,PSG,2,1,H,9,11,2
+Inter Milan,PSG,1,0,H,7,11,2
+Inter Milan,PSG,0,2,A,7,11,0
+Liverpool,Juventus,3,0,H,9,8,2
+Atletico Madrid,AC Milan,1,3,A,2,0,0
+AC Milan,PSG,4,1,H,0,11,2

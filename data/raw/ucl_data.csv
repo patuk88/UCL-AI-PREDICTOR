@@ -1,0 +1,501 @@
+HomeTeam,AwayTeam,HS,AS,FTR
+Inter Milan,AC Milan,15,12,H
+Man City,Atletico Madrid,17,11,H
+Bayer Leverkusen,Bayern Munich,23,12,H
+Man City,Atletico Madrid,14,13,A
+Juventus,Bayern Munich,20,11,H
+Inter Milan,Juventus,12,15,A
+Real Madrid,AC Milan,20,18,H
+Bayer Leverkusen,Inter Milan,16,11,H
+Inter Milan,Barcelona,16,18,H
+Real Madrid,Arsenal,18,10,H
+Arsenal,Bayer Leverkusen,18,12,H
+Inter Milan,Liverpool,11,15,A
+Real Madrid,Bayer Leverkusen,15,16,H
+PSG,Inter Milan,10,10,D
+AC Milan,Man City,14,15,A
+Liverpool,Barcelona,21,16,H
+Bayern Munich,Real Madrid,19,16,D
+Barcelona,Man City,13,18,A
+Bayer Leverkusen,AC Milan,15,17,D
+Juventus,Barcelona,12,12,A
+Arsenal,PSG,14,19,A
+AC Milan,Juventus,12,17,A
+PSG,Juventus,12,12,D
+Real Madrid,Bayer Leverkusen,19,19,H
+Real Madrid,Bayern Munich,16,12,H
+Barcelona,PSG,24,11,H
+Juventus,Atletico Madrid,19,9,H
+AC Milan,Real Madrid,15,11,H
+Arsenal,Atletico Madrid,16,10,H
+Liverpool,Juventus,16,12,H
+Inter Milan,Juventus,24,18,H
+Man City,PSG,10,15,A
+Inter Milan,Arsenal,13,14,H
+Arsenal,Man City,18,13,H
+AC Milan,Atletico Madrid,15,14,H
+Bayern Munich,Inter Milan,24,18,H
+PSG,Atletico Madrid,15,13,D
+Barcelona,Atletico Madrid,19,16,H
+Arsenal,Bayern Munich,20,19,D
+Inter Milan,Man City,14,9,H
+PSG,Liverpool,13,13,D
+Liverpool,Atletico Madrid,12,10,A
+Arsenal,PSG,22,14,H
+Inter Milan,AC Milan,13,12,A
+Inter Milan,Bayern Munich,21,11,H
+Liverpool,Real Madrid,19,11,H
+Barcelona,Juventus,20,10,H
+Bayer Leverkusen,Juventus,13,10,H
+AC Milan,PSG,20,11,H
+Juventus,Real Madrid,14,12,H
+Inter Milan,Man City,11,17,A
+Bayern Munich,AC Milan,22,8,H
+Man City,Real Madrid,22,13,H
+Bayer Leverkusen,Atletico Madrid,10,14,A
+Man City,PSG,11,10,A
+Real Madrid,Arsenal,11,15,A
+AC Milan,Juventus,24,17,H
+Inter Milan,PSG,16,12,H
+Inter Milan,Arsenal,10,14,A
+Man City,Real Madrid,18,12,H
+Atletico Madrid,Liverpool,15,9,H
+Real Madrid,Arsenal,22,12,H
+Barcelona,Real Madrid,21,12,H
+Juventus,Barcelona,13,9,H
+Inter Milan,Juventus,21,19,A
+Bayern Munich,Real Madrid,21,18,H
+PSG,Real Madrid,13,16,A
+Real Madrid,Juventus,23,12,H
+Man City,Inter Milan,24,8,H
+Arsenal,Juventus,23,8,H
+Bayer Leverkusen,AC Milan,23,18,H
+Barcelona,Man City,18,16,A
+PSG,Barcelona,20,18,D
+PSG,Juventus,17,15,H
+Barcelona,Real Madrid,22,10,H
+Juventus,Bayer Leverkusen,11,11,D
+AC Milan,Inter Milan,10,10,H
+Inter Milan,Liverpool,16,14,H
+Juventus,Arsenal,12,13,D
+Inter Milan,PSG,11,10,A
+Juventus,Bayer Leverkusen,16,15,D
+Real Madrid,Bayer Leverkusen,11,9,H
+Barcelona,PSG,14,10,H
+Man City,Atletico Madrid,17,8,H
+PSG,Arsenal,13,10,A
+Arsenal,Real Madrid,24,18,H
+Real Madrid,Inter Milan,18,12,H
+Man City,Arsenal,15,8,H
+Bayern Munich,Arsenal,24,9,H
+PSG,AC Milan,23,19,H
+Arsenal,Liverpool,19,8,H
+AC Milan,Arsenal,22,8,H
+Bayern Munich,Liverpool,10,8,D
+Barcelona,AC Milan,23,18,H
+PSG,Juventus,20,17,A
+Arsenal,Atletico Madrid,13,16,A
+Bayer Leverkusen,Barcelona,16,11,H
+Liverpool,Bayer Leverkusen,20,9,H
+Bayern Munich,Man City,15,13,H
+Juventus,Inter Milan,21,11,H
+Juventus,Bayer Leverkusen,15,17,H
+AC Milan,Liverpool,12,16,A
+Barcelona,Bayern Munich,16,17,A
+Bayern Munich,Barcelona,12,12,A
+Atletico Madrid,Arsenal,23,12,H
+PSG,Juventus,19,11,H
+Juventus,Bayern Munich,20,18,H
+Arsenal,Juventus,11,16,A
+Man City,PSG,14,18,A
+Atletico Madrid,Juventus,23,18,H
+Liverpool,Barcelona,17,8,H
+Real Madrid,Atletico Madrid,11,9,D
+Atletico Madrid,Bayer Leverkusen,20,12,H
+Man City,Atletico Madrid,20,18,H
+AC Milan,Bayern Munich,21,15,H
+Barcelona,Bayern Munich,23,13,H
+AC Milan,Juventus,13,19,A
+Liverpool,AC Milan,18,9,H
+Juventus,Liverpool,23,14,H
+Atletico Madrid,AC Milan,24,13,H
+PSG,AC Milan,10,9,A
+Bayer Leverkusen,Arsenal,23,16,H
+AC Milan,Liverpool,21,11,H
+Juventus,AC Milan,24,19,H
+AC Milan,Bayern Munich,13,16,D
+Juventus,Liverpool,21,18,D
+Inter Milan,Bayer Leverkusen,10,17,A
+PSG,AC Milan,24,15,H
+Juventus,Liverpool,21,13,H
+PSG,Inter Milan,13,11,H
+Bayern Munich,Barcelona,17,8,H
+Inter Milan,Real Madrid,14,11,D
+Arsenal,Liverpool,11,14,A
+Arsenal,Real Madrid,11,19,A
+Real Madrid,Arsenal,17,9,H
+AC Milan,Atletico Madrid,11,16,A
+Barcelona,Juventus,11,13,H
+Atletico Madrid,Real Madrid,18,13,H
+Liverpool,Inter Milan,22,12,H
+Bayer Leverkusen,Real Madrid,19,12,H
+Inter Milan,Atletico Madrid,24,10,H
+Juventus,Barcelona,18,16,A
+Inter Milan,Barcelona,17,17,H
+Real Madrid,Man City,17,14,D
+AC Milan,Bayer Leverkusen,15,17,A
+Atletico Madrid,PSG,20,15,H
+Real Madrid,Juventus,22,12,H
+Liverpool,PSG,21,15,H
+Juventus,Inter Milan,23,16,H
+PSG,Real Madrid,13,9,H
+Barcelona,Liverpool,11,17,A
+Juventus,Inter Milan,22,14,H
+Liverpool,PSG,18,19,H
+Arsenal,Liverpool,24,19,H
+PSG,Juventus,24,8,H
+PSG,Arsenal,14,16,A
+Inter Milan,Atletico Madrid,18,15,A
+Real Madrid,Man City,11,15,A
+Juventus,Bayer Leverkusen,22,8,H
+Juventus,Bayern Munich,24,18,H
+Inter Milan,Liverpool,14,10,H
+Liverpool,Atletico Madrid,12,12,D
+Liverpool,Bayern Munich,24,12,H
+AC Milan,Barcelona,11,13,A
+Bayern Munich,Liverpool,15,8,H
+Real Madrid,AC Milan,22,15,H
+AC Milan,Juventus,22,12,H
+Inter Milan,Atletico Madrid,14,13,A
+Liverpool,Juventus,18,9,H
+Bayern Munich,Atletico Madrid,17,10,H
+PSG,Inter Milan,20,8,H
+Liverpool,Arsenal,21,10,H
+Liverpool,Inter Milan,17,12,H
+Man City,Inter Milan,13,14,A
+Juventus,Bayern Munich,15,13,H
+Bayern Munich,Juventus,20,15,H
+Bayern Munich,Barcelona,17,11,H
+Atletico Madrid,Real Madrid,11,10,D
+Real Madrid,Juventus,16,13,A
+Arsenal,Barcelona,18,11,H
+Bayer Leverkusen,Arsenal,23,16,H
+AC Milan,Real Madrid,12,18,A
+Liverpool,AC Milan,13,10,D
+Bayern Munich,AC Milan,16,10,H
+AC Milan,Inter Milan,10,16,A
+PSG,Inter Milan,11,16,A
+Juventus,AC Milan,21,17,H
+PSG,Liverpool,18,8,H
+AC Milan,Inter Milan,12,14,H
+Juventus,Barcelona,13,12,H
+Atletico Madrid,AC Milan,19,13,H
+AC Milan,Barcelona,24,10,H
+AC Milan,Inter Milan,24,16,H
+Bayer Leverkusen,AC Milan,20,13,H
+PSG,Barcelona,22,10,H
+Barcelona,Arsenal,23,19,H
+Man City,Bayern Munich,17,16,D
+Liverpool,AC Milan,21,18,D
+AC Milan,Man City,22,12,H
+Atletico Madrid,Liverpool,14,11,D
+Bayer Leverkusen,Bayern Munich,23,13,H
+Juventus,Barcelona,13,9,H
+Barcelona,Atletico Madrid,19,18,A
+Juventus,PSG,18,8,H
+Inter Milan,Bayer Leverkusen,18,11,H
+Arsenal,PSG,15,19,A
+PSG,Real Madrid,11,15,A
+Arsenal,Barcelona,23,14,H
+AC Milan,Bayer Leverkusen,11,15,A
+Bayer Leverkusen,Arsenal,17,18,H
+Bayer Leverkusen,Bayern Munich,13,12,H
+Atletico Madrid,Bayer Leverkusen,20,12,H
+Real Madrid,Inter Milan,21,12,H
+Arsenal,Atletico Madrid,16,8,H
+Juventus,Liverpool,17,10,H
+AC Milan,Inter Milan,12,18,A
+Inter Milan,Arsenal,17,14,A
+Liverpool,Juventus,20,19,A
+Arsenal,AC Milan,20,17,H
+Man City,PSG,16,12,H
+Liverpool,Man City,19,11,H
+Bayer Leverkusen,Inter Milan,15,16,H
+Bayern Munich,Atletico Madrid,20,8,H
+PSG,AC Milan,14,10,H
+Barcelona,Man City,24,15,H
+Inter Milan,Liverpool,24,13,H
+Inter Milan,Juventus,22,16,H
+Barcelona,Real Madrid,20,13,H
+Atletico Madrid,Man City,20,15,H
+PSG,AC Milan,14,8,H
+Juventus,Bayern Munich,18,16,D
+Juventus,Barcelona,12,12,A
+Bayer Leverkusen,Real Madrid,23,9,H
+Juventus,PSG,11,18,A
+Man City,Atletico Madrid,13,19,A
+Inter Milan,PSG,15,18,A
+Bayern Munich,Bayer Leverkusen,22,18,H
+Liverpool,Bayern Munich,15,14,D
+Bayer Leverkusen,Bayern Munich,23,12,H
+Bayern Munich,Real Madrid,24,13,H
+Real Madrid,Bayer Leverkusen,21,15,H
+Atletico Madrid,Real Madrid,24,17,H
+PSG,Man City,14,18,A
+Inter Milan,Arsenal,21,16,H
+Bayern Munich,Liverpool,18,13,H
+AC Milan,Man City,22,9,H
+Juventus,Real Madrid,13,14,A
+Juventus,AC Milan,21,8,H
+PSG,AC Milan,24,14,H
+Man City,Juventus,14,17,H
+Atletico Madrid,Real Madrid,22,9,H
+Barcelona,Atletico Madrid,19,16,D
+Inter Milan,Juventus,11,8,A
+Barcelona,PSG,10,15,A
+Man City,Inter Milan,11,11,A
+Inter Milan,Liverpool,15,13,H
+Inter Milan,Bayern Munich,13,18,A
+Atletico Madrid,Man City,18,18,H
+Inter Milan,Bayern Munich,12,10,A
+AC Milan,Juventus,21,17,H
+Atletico Madrid,Barcelona,23,10,H
+Inter Milan,Bayer Leverkusen,10,8,A
+Bayer Leverkusen,Bayern Munich,22,19,H
+Man City,Inter Milan,21,17,H
+Juventus,PSG,11,15,A
+Atletico Madrid,Inter Milan,20,17,H
+Arsenal,Barcelona,22,18,H
+Liverpool,Real Madrid,19,9,H
+AC Milan,Atletico Madrid,20,8,H
+Bayer Leverkusen,Man City,24,14,H
+Bayer Leverkusen,Bayern Munich,24,14,H
+Arsenal,Liverpool,18,16,A
+PSG,Juventus,16,17,A
+Arsenal,PSG,17,8,H
+Juventus,Liverpool,18,18,D
+Bayer Leverkusen,Bayern Munich,19,16,A
+Barcelona,Liverpool,11,10,A
+AC Milan,Liverpool,18,19,H
+Atletico Madrid,Juventus,18,16,H
+Barcelona,Inter Milan,18,15,A
+Liverpool,PSG,15,18,H
+Juventus,Barcelona,20,10,H
+Juventus,Bayer Leverkusen,21,14,H
+Atletico Madrid,Inter Milan,21,10,H
+Liverpool,Bayer Leverkusen,18,12,H
+Bayer Leverkusen,Real Madrid,11,10,H
+Inter Milan,Real Madrid,18,13,H
+Liverpool,Man City,22,11,H
+Liverpool,Inter Milan,20,13,H
+Juventus,Liverpool,21,13,H
+Arsenal,Bayern Munich,12,9,D
+PSG,Barcelona,17,15,H
+Liverpool,PSG,18,10,H
+Real Madrid,Bayer Leverkusen,13,8,H
+Liverpool,Inter Milan,11,9,H
+Inter Milan,Arsenal,15,9,H
+Liverpool,Inter Milan,10,8,H
+PSG,Inter Milan,16,12,H
+AC Milan,Atletico Madrid,23,19,H
+Atletico Madrid,Real Madrid,15,13,H
+Arsenal,Inter Milan,19,9,H
+Bayer Leverkusen,Liverpool,14,16,A
+Bayer Leverkusen,Barcelona,24,19,H
+Bayern Munich,Juventus,15,9,H
+Inter Milan,PSG,13,19,A
+Atletico Madrid,Liverpool,23,17,H
+Bayer Leverkusen,AC Milan,22,13,H
+Liverpool,AC Milan,20,9,H
+PSG,Bayern Munich,12,15,A
+Inter Milan,Man City,21,12,H
+PSG,Man City,19,10,H
+PSG,Barcelona,21,9,H
+Real Madrid,Barcelona,17,18,H
+Bayer Leverkusen,Liverpool,14,18,A
+Juventus,Bayern Munich,17,14,H
+Barcelona,Man City,16,13,D
+Barcelona,Real Madrid,14,11,D
+Atletico Madrid,Bayer Leverkusen,24,16,H
+Barcelona,Atletico Madrid,14,12,D
+Barcelona,Atletico Madrid,22,14,H
+Bayern Munich,Atletico Madrid,23,10,H
+Liverpool,Man City,10,11,H
+Juventus,Atletico Madrid,16,11,H
+Bayern Munich,Atletico Madrid,19,10,H
+Bayern Munich,Atletico Madrid,15,14,H
+Arsenal,Juventus,14,13,A
+Arsenal,Liverpool,13,14,H
+Arsenal,Liverpool,13,13,H
+AC Milan,Atletico Madrid,10,18,A
+Real Madrid,Bayern Munich,12,12,D
+Liverpool,Atletico Madrid,15,18,A
+Atletico Madrid,AC Milan,16,12,H
+Real Madrid,PSG,16,9,H
+Inter Milan,Juventus,24,9,H
+Juventus,AC Milan,13,17,A
+Atletico Madrid,PSG,19,13,H
+Man City,Arsenal,20,19,H
+Real Madrid,Liverpool,10,15,A
+Bayer Leverkusen,Liverpool,23,15,H
+AC Milan,Barcelona,24,19,H
+Real Madrid,Liverpool,11,10,H
+Liverpool,Bayern Munich,15,19,A
+Man City,Barcelona,20,15,H
+Atletico Madrid,Liverpool,17,19,H
+Barcelona,Atletico Madrid,15,15,A
+Juventus,Bayern Munich,15,13,H
+AC Milan,Bayer Leverkusen,15,19,A
+Bayer Leverkusen,Atletico Madrid,17,18,H
+Inter Milan,Real Madrid,22,18,H
+Arsenal,Man City,10,10,D
+Barcelona,Juventus,20,9,H
+Bayer Leverkusen,Barcelona,19,19,H
+Inter Milan,Bayern Munich,19,9,H
+Inter Milan,AC Milan,12,8,H
+Real Madrid,Juventus,18,9,H
+Atletico Madrid,PSG,21,14,H
+Bayern Munich,Juventus,16,16,H
+Juventus,Man City,18,15,A
+AC Milan,Juventus,14,8,H
+Arsenal,Man City,14,8,H
+Liverpool,Arsenal,12,10,A
+AC Milan,Liverpool,23,18,H
+PSG,Bayern Munich,22,19,A
+Real Madrid,Bayern Munich,19,13,H
+Liverpool,AC Milan,15,8,H
+Man City,Bayern Munich,10,16,A
+Bayern Munich,Real Madrid,21,14,H
+Real Madrid,Man City,11,16,A
+Real Madrid,Atletico Madrid,17,17,D
+Barcelona,Man City,15,12,A
+Atletico Madrid,Real Madrid,12,14,D
+AC Milan,Juventus,20,12,H
+PSG,Bayern Munich,21,9,H
+Juventus,Arsenal,12,14,D
+Bayer Leverkusen,Man City,15,12,H
+PSG,Bayern Munich,17,12,H
+Juventus,Barcelona,22,10,H
+Real Madrid,AC Milan,21,15,H
+Liverpool,Man City,18,11,H
+AC Milan,Man City,15,14,H
+Real Madrid,Man City,16,9,H
+Barcelona,Bayern Munich,17,11,H
+PSG,Real Madrid,19,10,H
+Liverpool,PSG,10,8,A
+Liverpool,Atletico Madrid,17,9,H
+AC Milan,Arsenal,10,19,A
+Man City,Inter Milan,24,9,H
+Atletico Madrid,Barcelona,17,8,H
+Juventus,Bayer Leverkusen,12,15,A
+AC Milan,Barcelona,15,15,D
+Barcelona,Inter Milan,21,9,H
+Atletico Madrid,AC Milan,21,19,D
+Inter Milan,Real Madrid,18,11,H
+Real Madrid,AC Milan,18,8,H
+AC Milan,Man City,14,10,H
+AC Milan,Juventus,12,17,A
+Inter Milan,Bayer Leverkusen,12,9,H
+Man City,Atletico Madrid,18,16,H
+Liverpool,PSG,14,17,A
+Man City,Arsenal,14,9,H
+AC Milan,Barcelona,12,11,A
+Man City,Arsenal,21,11,H
+Barcelona,Arsenal,10,18,A
+Bayer Leverkusen,Barcelona,24,17,H
+Arsenal,Man City,21,10,H
+Inter Milan,Barcelona,22,18,H
+Atletico Madrid,Barcelona,13,15,D
+Bayern Munich,PSG,22,13,H
+AC Milan,Arsenal,23,11,H
+Liverpool,Atletico Madrid,10,14,A
+Arsenal,Bayern Munich,12,15,A
+Man City,Juventus,13,12,D
+Barcelona,AC Milan,22,16,H
+Bayern Munich,Atletico Madrid,12,10,D
+Bayern Munich,Barcelona,13,16,A
+Real Madrid,Liverpool,21,16,H
+Liverpool,Barcelona,16,11,H
+Juventus,Man City,17,19,D
+PSG,Inter Milan,19,17,H
+AC Milan,Man City,19,19,D
+Man City,Real Madrid,16,17,D
+PSG,Atletico Madrid,11,9,D
+AC Milan,Inter Milan,23,19,H
+Bayer Leverkusen,Liverpool,14,8,H
+Inter Milan,Man City,12,12,A
+Real Madrid,Bayer Leverkusen,19,15,H
+Barcelona,Arsenal,12,19,A
+Atletico Madrid,Real Madrid,19,10,H
+Bayern Munich,Liverpool,16,15,D
+Bayern Munich,Juventus,19,11,H
+Bayern Munich,Barcelona,20,13,H
+Bayern Munich,Inter Milan,14,8,H
+Bayer Leverkusen,Liverpool,20,11,H
+Barcelona,Bayern Munich,13,19,A
+Atletico Madrid,Bayern Munich,19,12,H
+Inter Milan,Liverpool,13,15,H
+PSG,Bayer Leverkusen,19,11,H
+PSG,Man City,10,19,A
+Real Madrid,Bayern Munich,14,10,H
+Real Madrid,Bayern Munich,19,18,H
+Inter Milan,Arsenal,18,9,H
+PSG,AC Milan,17,12,H
+Barcelona,Juventus,10,8,D
+AC Milan,Bayern Munich,15,12,A
+Barcelona,Real Madrid,19,17,A
+Bayer Leverkusen,Real Madrid,16,15,H
+Arsenal,PSG,11,18,A
+Bayer Leverkusen,Man City,20,18,D
+Atletico Madrid,Arsenal,21,18,H
+Atletico Madrid,Inter Milan,19,17,H
+PSG,Real Madrid,13,12,D
+PSG,Arsenal,13,19,A
+Bayer Leverkusen,Liverpool,15,14,A
+Man City,Liverpool,19,15,H
+PSG,Bayern Munich,21,19,H
+Juventus,Barcelona,19,9,H
+Arsenal,AC Milan,17,8,H
+Inter Milan,Bayer Leverkusen,17,16,A
+Liverpool,Arsenal,20,10,H
+Liverpool,Bayer Leverkusen,11,8,A
+Bayer Leverkusen,Atletico Madrid,10,11,H
+Bayern Munich,Inter Milan,22,11,H
+Juventus,AC Milan,19,16,D
+PSG,Liverpool,15,8,H
+PSG,Bayer Leverkusen,10,9,D
+Juventus,Inter Milan,10,19,A
+Barcelona,Liverpool,13,9,H
+Inter Milan,Arsenal,13,8,H
+Atletico Madrid,Bayer Leverkusen,23,10,H
+Arsenal,PSG,20,12,H
+PSG,Arsenal,12,9,H
+Bayer Leverkusen,Arsenal,21,16,H
+Juventus,Atletico Madrid,15,16,D
+Inter Milan,Liverpool,13,19,A
+PSG,Man City,18,19,H
+AC Milan,Atletico Madrid,12,18,A
+Bayer Leverkusen,Inter Milan,10,13,H
+Man City,Juventus,16,12,H
+Arsenal,Real Madrid,23,12,H
+PSG,Arsenal,17,9,H
+Atletico Madrid,PSG,19,10,H
+Arsenal,Inter Milan,24,18,H
+Inter Milan,Man City,19,18,D
+PSG,Liverpool,23,18,H
+Real Madrid,Arsenal,19,8,H
+Bayern Munich,Man City,24,16,H
+Bayer Leverkusen,Barcelona,11,19,A
+AC Milan,Inter Milan,13,11,H
+Atletico Madrid,Arsenal,10,19,A
+AC Milan,Arsenal,23,18,H
+AC Milan,Inter Milan,24,15,H
+Bayern Munich,Man City,15,13,H
+Arsenal,PSG,20,18,A
+Bayer Leverkusen,Real Madrid,16,11,H
+Man City,AC Milan,18,10,H
+Atletico Madrid,Bayern Munich,13,18,A
+Real Madrid,Juventus,11,10,A
+Bayer Leverkusen,Real Madrid,19,11,H
+Inter Milan,Real Madrid,11,8,A
+Liverpool,Bayer Leverkusen,14,11,H
